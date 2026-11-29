@@ -1,0 +1,325 @@
+{
+  "resourceType": "Bundle",
+  "id": "9ceed50f-c71c-4c5c-816b-3e8d1d2ce040",
+  "meta": {
+    "lastUpdated": "2026-11-28T22:49:39.878-05:00"
+  },
+  "type": "searchset",
+  "total": 13,
+  "link": [
+    {
+      "relation": "self",
+      "url": "https://r4.smarthealthit.org?_getpages=9ceed50f-c71c-4c5c-816b-3e8d1d2ce040&_getpagesoffset=5&_count=5&_pretty=true&_bundletype=searchset"
+    },
+    {
+      "relation": "next",
+      "url": "https://r4.smarthealthit.org?_getpages=9ceed50f-c71c-4c5c-816b-3e8d1d2ce040&_getpagesoffset=10&_count=5&_pretty=true&_bundletype=searchset"
+    },
+    {
+      "relation": "previous",
+      "url": "https://r4.smarthealthit.org?_getpages=9ceed50f-c71c-4c5c-816b-3e8d1d2ce040&_getpagesoffset=0&_count=5&_pretty=true&_bundletype=searchset"
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/a350d6ef-bf36-4e83-83ae-0d8ea663ae02",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "a350d6ef-bf36-4e83-83ae-0d8ea663ae02",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:05:56.709-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "4548-4",
+              "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+            }
+          ],
+          "text": "Hemoglobin A1c/Hemoglobin.total in Blood"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/d525e7e1-22ab-4f06-b3f5-ea38457d00cb"
+        },
+        "effectiveDateTime": "2014-09-01T16:34:40+00:00",
+        "issued": "2014-09-01T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 6.016353639263023,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/bc0e4dab-1e56-46b8-a641-8e4c61421d17",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "bc0e4dab-1e56-46b8-a641-8e4c61421d17",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:10:36.702-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "4548-4",
+              "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+            }
+          ],
+          "text": "Hemoglobin A1c/Hemoglobin.total in Blood"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/46096c8d-260c-4725-97be-378c8d0e2b0c"
+        },
+        "effectiveDateTime": "2015-09-07T16:34:40+00:00",
+        "issued": "2015-09-07T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 5.584320793228178,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/1b41b5fc-0775-4433-8c3c-477a601591df",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "1b41b5fc-0775-4433-8c3c-477a601591df",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:07:57.693-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "4548-4",
+              "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+            }
+          ],
+          "text": "Hemoglobin A1c/Hemoglobin.total in Blood"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/f281cd87-2872-4e5d-8ba2-0e87787ba51d"
+        },
+        "effectiveDateTime": "2016-09-12T16:34:40+00:00",
+        "issued": "2016-09-12T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 5.314300264456399,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/42f553a5-3a45-427f-9ea6-defe4173fa40",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "42f553a5-3a45-427f-9ea6-defe4173fa40",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:07:33.978-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "4548-4",
+              "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+            }
+          ],
+          "text": "Hemoglobin A1c/Hemoglobin.total in Blood"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/fd56321b-cd65-4be2-8198-5f0a840b1a68"
+        },
+        "effectiveDateTime": "2017-09-18T16:34:40+00:00",
+        "issued": "2017-09-18T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 5.314300264456399,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/a42f0e64-f5aa-4302-9644-9d24bb91ebfd",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "a42f0e64-f5aa-4302-9644-9d24bb91ebfd",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:09:44.647-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "4548-4",
+              "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+            }
+          ],
+          "text": "Hemoglobin A1c/Hemoglobin.total in Blood"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/150671db-ad1f-4709-b752-e5cca2c0a509"
+        },
+        "effectiveDateTime": "2018-09-24T16:34:40+00:00",
+        "issued": "2018-09-24T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 5.314300264456399,
+          "unit": "%",
+          "system": "http://unitsofmeasure.org",
+          "code": "%"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    }
+  ]
+}

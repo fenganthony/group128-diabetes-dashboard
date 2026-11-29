@@ -1,0 +1,1767 @@
+{
+  "resourceType": "Bundle",
+  "id": "4eb539b0-249f-40e3-ad81-f47fa9a3e0e7",
+  "meta": {
+    "lastUpdated": "2026-11-28T22:50:06.031-05:00"
+  },
+  "type": "searchset",
+  "total": 25,
+  "link": [
+    {
+      "relation": "self",
+      "url": "https://r4.smarthealthit.org/MedicationRequest?_count=50&patient=9bf59715-246f-4ce2-85a6-58c1757f8d21"
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/dc196cb6-4d4a-4e81-9a50-564824647804",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "dc196cb6-4d4a-4e81-9a50-564824647804",
+        "meta": {
+          "versionId": "7",
+          "lastUpdated": "2026-10-05T02:57:32.240-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "1804799",
+              "display": "Alteplase 100 MG Injection"
+            }
+          ],
+          "text": "Alteplase 100 MG Injection"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/7445b785-af45-4164-bb16-9f5c4dc7d1a0"
+        },
+        "authoredOn": "2011-10-24T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"7\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/65e3eaa5-c027-4ded-895a-a5aea7f221a1",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "65e3eaa5-c027-4ded-895a-a5aea7f221a1",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:11:14.074-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "2001499",
+              "display": "Vitamin B 12 5 MG/ML Injectable Solution"
+            }
+          ],
+          "text": "Vitamin B 12 5 MG/ML Injectable Solution"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/beb24d10-6c8a-40a0-baa7-771648e4e68f"
+        },
+        "authoredOn": "1982-02-01T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/ab5725c8-ca1b-4b0c-9b81-a773a35dcc53",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "ab5725c8-ca1b-4b0c-9b81-a773a35dcc53",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:11:10.031-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/21a50541-5aac-4904-be2f-0a5985d7464a"
+        },
+        "authoredOn": "2014-01-01T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/0bc74264-6e97-482e-b296-9f6f535f0265",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "0bc74264-6e97-482e-b296-9f6f535f0265",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:11:06.517-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/8f5bb9ff-1f7d-4cf0-8ee1-9f20011506ff"
+        },
+        "authoredOn": "2010-01-02T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/32a4e9f2-a5ff-4de3-b26b-5a8f1f86b82a",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "32a4e9f2-a5ff-4de3-b26b-5a8f1f86b82a",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:09:49.266-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/f68ef9f9-c333-425f-84dc-57c2a8fcecf0"
+        },
+        "authoredOn": "2013-01-01T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/0745f86e-e1ee-47e9-8961-91bbb8df9f8d",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "0745f86e-e1ee-47e9-8961-91bbb8df9f8d",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:08:48.441-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/250302d0-43ee-4bf7-8160-bc977533553b"
+        },
+        "authoredOn": "2009-01-02T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/9909eb3d-2b73-4d21-b3ae-caea35bfe5cc",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "9909eb3d-2b73-4d21-b3ae-caea35bfe5cc",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:08:39.727-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/2a543fee-fcf9-431e-a1b2-36b615286823"
+        },
+        "authoredOn": "2011-01-02T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/08cbb8f0-9d3f-4e58-b729-f765bd578652",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "08cbb8f0-9d3f-4e58-b729-f765bd578652",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:05:23.589-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/3f14e62a-fb75-46b1-a046-3ca05e737ff3"
+        },
+        "authoredOn": "2020-12-30T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/e67b74a2-fddb-4f27-9c80-e952a7d6ea32",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "e67b74a2-fddb-4f27-9c80-e952a7d6ea32",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:05:23.043-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/c64b7391-7108-47fb-8d5d-86ece67272a6"
+        },
+        "authoredOn": "2017-12-31T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/bfeeb760-f12c-4c4f-80fd-545c9a1cd580",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "bfeeb760-f12c-4c4f-80fd-545c9a1cd580",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:04:56.809-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/e9ee926c-556f-4e8f-8377-573359530197"
+        },
+        "authoredOn": "2019-12-31T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/3aa9f06d-a98e-4b41-a385-28d716ac2671",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "3aa9f06d-a98e-4b41-a385-28d716ac2671",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:04:39.724-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316049",
+              "display": "Hydrochlorothiazide 25 MG"
+            }
+          ],
+          "text": "Hydrochlorothiazide 25 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/303d79de-15a0-4826-825c-596acedfe3cc"
+        },
+        "authoredOn": "1967-06-19T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/2c370a96-d873-453b-aeed-9db07a27f0e0"
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/a81598fc-61a7-4f51-bbb9-f590bb1a9177",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "a81598fc-61a7-4f51-bbb9-f590bb1a9177",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:04:21.791-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "309362",
+              "display": "Clopidogrel 75 MG Oral Tablet"
+            }
+          ],
+          "text": "Clopidogrel 75 MG Oral Tablet"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/7445b785-af45-4164-bb16-9f5c4dc7d1a0"
+        },
+        "authoredOn": "2011-10-24T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/7a878848-f61d-4e47-b2f5-0020dd2b9d58",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "7a878848-f61d-4e47-b2f5-0020dd2b9d58",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:04:08.209-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/00c705be-6466-4e82-87a4-abd366aa2476"
+        },
+        "authoredOn": "2007-01-03T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/feac2c45-1ea8-4cc2-9560-8150cbe802ec",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "feac2c45-1ea8-4cc2-9560-8150cbe802ec",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:03:02.304-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "745679",
+              "display": "200 ACTUAT Albuterol 0.09 MG/ACTUAT Metered Dose Inhaler"
+            }
+          ],
+          "text": "200 ACTUAT Albuterol 0.09 MG/ACTUAT Metered Dose Inhaler"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/40274002-ec56-4e95-877f-d6e6b3003d66"
+        },
+        "authoredOn": "1950-11-15T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "asNeededBoolean": true
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/d7ee5c31-8391-484d-9583-7ddd21429e9a",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "d7ee5c31-8391-484d-9583-7ddd21429e9a",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:02:48.108-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/874a0079-7658-4942-bab3-bb34df051b87"
+        },
+        "authoredOn": "2015-01-01T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/82e787f6-21dd-43e0-96e4-9daea4433d1a",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "82e787f6-21dd-43e0-96e4-9daea4433d1a",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:02:11.643-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "895994",
+              "display": "120 ACTUAT Fluticasone propionate 0.044 MG/ACTUAT Metered Dose Inhaler"
+            }
+          ],
+          "text": "120 ACTUAT Fluticasone propionate 0.044 MG/ACTUAT Metered Dose Inhaler"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/40274002-ec56-4e95-877f-d6e6b3003d66"
+        },
+        "authoredOn": "1950-11-15T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "asNeededBoolean": true
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/fe5bd0bf-4920-436f-95e9-438b0388f664",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "fe5bd0bf-4920-436f-95e9-438b0388f664",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:01:08.065-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/43c256b1-99fc-453b-b507-1c783ef3493c"
+        },
+        "authoredOn": "2006-01-03T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/2a4d0c5d-fe07-41da-b8ba-ebeb818ff6ae",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "2a4d0c5d-fe07-41da-b8ba-ebeb818ff6ae",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:00:10.844-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/26e03564-c5df-4a12-83fe-000e8b419aad"
+        },
+        "authoredOn": "2016-12-31T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/0bb45d5c-10d5-4277-a64e-5b8e64417e05",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "0bb45d5c-10d5-4277-a64e-5b8e64417e05",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:00:02.000-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/1be9a4da-523f-4073-9fca-531d83ecba67"
+        },
+        "authoredOn": "2016-01-01T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/73dfe24b-1b3b-4366-9366-ea299417130d",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "73dfe24b-1b3b-4366-9366-ea299417130d",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:59:22.366-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/a28e6548-a875-439d-a77f-196ddcec8617"
+        },
+        "authoredOn": "2018-12-31T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/bfb560cd-369e-4c1e-8073-dc64e32ef117",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "bfb560cd-369e-4c1e-8073-dc64e32ef117",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:59:13.697-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "904419",
+              "display": "Alendronic acid 10 MG Oral Tablet"
+            }
+          ],
+          "text": "Alendronic acid 10 MG Oral Tablet"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/b3d8914b-a5fb-47d1-b829-3b0dd4c3ba1e"
+        },
+        "authoredOn": "2019-09-30T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/6f6dd60e-c1d8-4a16-94b8-40fc6df65453",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "6f6dd60e-c1d8-4a16-94b8-40fc6df65453",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:59:05.917-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/a72abed3-c785-417e-afae-c4056249545d"
+        },
+        "authoredOn": "2008-01-03T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/2fc69517-6bba-40ab-b9d6-26eec09a6280",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "2fc69517-6bba-40ab-b9d6-26eec09a6280",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:58:25.205-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "860975",
+              "display": "24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet"
+            }
+          ],
+          "text": "24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/a4deaf87-338a-40b5-bb8d-90e0f6c57e53"
+        },
+        "authoredOn": "1985-02-04T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/18c1215b-8fc4-466e-a15c-417004fb2535"
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/07438b70-7069-4303-9678-e8cc0c2c8d50",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "07438b70-7069-4303-9678-e8cc0c2c8d50",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:57:46.551-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/f14ae11f-b555-4e41-9554-3cfed90347c7"
+        },
+        "authoredOn": "2012-01-02T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/MedicationRequest/e93f4632-19b7-48a4-8521-0302f9427cd4",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "e93f4632-19b7-48a4-8521-0302f9427cd4",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:57:31.247-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "stopped",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "Simvistatin 10 MG"
+            }
+          ],
+          "text": "Simvistatin 10 MG"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/d3abab8b-6161-4c64-a02a-3af072951465"
+        },
+        "authoredOn": "2005-01-03T16:34:40+00:00",
+        "requester": {
+          "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+        },
+        "reasonReference": [
+          {
+            "reference": "Condition/70f5288b-581a-48e9-b30c-9489cb0f0926"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "sequence": 1,
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "asNeededBoolean": false,
+            "doseAndRate": [
+              {
+                "type": {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                      "code": "ordered",
+                      "display": "Ordered"
+                    }
+                  ]
+                },
+                "doseQuantity": {
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    }
+  ]
+}

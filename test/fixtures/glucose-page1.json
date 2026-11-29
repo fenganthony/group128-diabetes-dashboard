@@ -1,0 +1,1397 @@
+{
+  "resourceType": "Bundle",
+  "id": "4c22de92-e503-47ad-a2ae-12f60a97f652",
+  "meta": {
+    "lastUpdated": "2026-11-28T22:49:51.907-05:00"
+  },
+  "type": "searchset",
+  "total": 23,
+  "link": [
+    {
+      "relation": "self",
+      "url": "https://r4.smarthealthit.org/Observation?_count=50&_sort=date&code=http%3A%2F%2Floinc.org%7C2339-0&patient=9bf59715-246f-4ce2-85a6-58c1757f8d21"
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/80745b28-ae09-4929-9161-9ff13417cc42",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "80745b28-ae09-4929-9161-9ff13417cc42",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:05:23.959-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/4cf695e0-caec-48aa-9ca3-b8dc8ab8ce84"
+        },
+        "effectiveDateTime": "2011-06-06T16:34:40+00:00",
+        "issued": "2011-06-06T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 94.03117346500946,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/dae70c77-a212-46f2-9bbb-e878e3291689",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "dae70c77-a212-46f2-9bbb-e878e3291689",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:57:34.061-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/bf370c25-5a70-4ad1-b9de-c1a354607c00"
+        },
+        "effectiveDateTime": "2011-08-08T16:34:40+00:00",
+        "issued": "2011-08-08T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 98.50966036316468,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/c91595bd-cdb7-4663-bd12-a5c73575aa32",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "c91595bd-cdb7-4663-bd12-a5c73575aa32",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:02:20.408-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/7445b785-af45-4164-bb16-9f5c4dc7d1a0"
+        },
+        "effectiveDateTime": "2011-08-15T16:34:40+00:00",
+        "issued": "2011-08-15T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 86.89307989745137,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/f3123c4f-123a-47c4-b228-2a95eb8b1614",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "f3123c4f-123a-47c4-b228-2a95eb8b1614",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:01:10.374-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/f14ae11f-b555-4e41-9554-3cfed90347c7"
+        },
+        "effectiveDateTime": "2012-01-02T16:34:40+00:00",
+        "issued": "2012-01-02T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 71.51053117609375,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/45b77267-622e-4a57-adc8-97acd2b44ce0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "45b77267-622e-4a57-adc8-97acd2b44ce0",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:02:09.095-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/ac03fa95-f890-460c-b4c9-9985f390fbfd"
+        },
+        "effectiveDateTime": "2012-08-20T16:34:40+00:00",
+        "issued": "2012-08-20T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 95.87497421698899,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/c0ea383c-149e-4120-b7a2-641033b7ea61",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "c0ea383c-149e-4120-b7a2-641033b7ea61",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:59:16.839-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/f68ef9f9-c333-425f-84dc-57c2a8fcecf0"
+        },
+        "effectiveDateTime": "2013-01-01T16:34:40+00:00",
+        "issued": "2013-01-01T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 69.99327973275112,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/1681f914-e302-4754-98e6-a8d16ab36314",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "1681f914-e302-4754-98e6-a8d16ab36314",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:07:41.979-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/6ae863aa-1cda-43e6-873f-7a0e332ffe57"
+        },
+        "effectiveDateTime": "2013-08-26T16:34:40+00:00",
+        "issued": "2013-08-26T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 86.96701159634785,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/7e8ae538-4223-44e2-880e-d2f594c4e0c9",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "7e8ae538-4223-44e2-880e-d2f594c4e0c9",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:00:39.860-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/21a50541-5aac-4904-be2f-0a5985d7464a"
+        },
+        "effectiveDateTime": "2014-01-01T16:34:40+00:00",
+        "issued": "2014-01-01T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 75.44957159558768,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/91418142-dd28-466a-bc8f-98c98eea06a2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "91418142-dd28-466a-bc8f-98c98eea06a2",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:57:45.517-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/d525e7e1-22ab-4f06-b3f5-ea38457d00cb"
+        },
+        "effectiveDateTime": "2014-09-01T16:34:40+00:00",
+        "issued": "2014-09-01T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 87.15638781780365,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/32c26fae-16ff-4424-8775-3752363e9cbe",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "32c26fae-16ff-4424-8775-3752363e9cbe",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:09:29.337-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/874a0079-7658-4942-bab3-bb34df051b87"
+        },
+        "effectiveDateTime": "2015-01-01T16:34:40+00:00",
+        "issued": "2015-01-01T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 68.83184887001205,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/85fd75c1-8369-4919-b424-2f0377a7ce26",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "85fd75c1-8369-4919-b424-2f0377a7ce26",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:00:12.102-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/46096c8d-260c-4725-97be-378c8d0e2b0c"
+        },
+        "effectiveDateTime": "2015-09-07T16:34:40+00:00",
+        "issued": "2015-09-07T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 96.34409276623396,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/6c97e76e-e952-4632-8694-bb6699d472c9",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "6c97e76e-e952-4632-8694-bb6699d472c9",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:00:04.916-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/1be9a4da-523f-4073-9fca-531d83ecba67"
+        },
+        "effectiveDateTime": "2016-01-01T16:34:40+00:00",
+        "issued": "2016-01-01T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 87.13590202114457,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/dd49bd5d-820d-4c1c-a1d3-c9f1975af911",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "dd49bd5d-820d-4c1c-a1d3-c9f1975af911",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:01:57.891-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/f281cd87-2872-4e5d-8ba2-0e87787ba51d"
+        },
+        "effectiveDateTime": "2016-09-12T16:34:40+00:00",
+        "issued": "2016-09-12T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 93.42466393301565,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/57ea4d6a-1395-479b-9f1c-5c3edfe6f4e3",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "57ea4d6a-1395-479b-9f1c-5c3edfe6f4e3",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:03:17.853-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/26e03564-c5df-4a12-83fe-000e8b419aad"
+        },
+        "effectiveDateTime": "2016-12-31T16:34:40+00:00",
+        "issued": "2016-12-31T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 67.21843324340068,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/fc13c6ba-1312-4646-8bbb-71ddb30e47b0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "fc13c6ba-1312-4646-8bbb-71ddb30e47b0",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:59:33.911-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/fd56321b-cd65-4be2-8198-5f0a840b1a68"
+        },
+        "effectiveDateTime": "2017-09-18T16:34:40+00:00",
+        "issued": "2017-09-18T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 68.79806864326164,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/d58c8eab-1243-4b09-9f9b-5b2b32b2824d",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "d58c8eab-1243-4b09-9f9b-5b2b32b2824d",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:08:31.697-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/c64b7391-7108-47fb-8d5d-86ece67272a6"
+        },
+        "effectiveDateTime": "2017-12-31T16:34:40+00:00",
+        "issued": "2017-12-31T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 78.75904346190897,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/960d7c03-0b7b-4ae1-abf3-cd4a02449d9d",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "960d7c03-0b7b-4ae1-abf3-cd4a02449d9d",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:02:10.265-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/150671db-ad1f-4709-b752-e5cca2c0a509"
+        },
+        "effectiveDateTime": "2018-09-24T16:34:40+00:00",
+        "issued": "2018-09-24T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 76.94252828668655,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/aedc22f9-7b3b-41a1-9713-6ceefd6f0c6b",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "aedc22f9-7b3b-41a1-9713-6ceefd6f0c6b",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:01:45.336-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/a28e6548-a875-439d-a77f-196ddcec8617"
+        },
+        "effectiveDateTime": "2018-12-31T16:34:40+00:00",
+        "issued": "2018-12-31T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 91.36409298282581,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/465ed525-c9b6-49f8-a8d7-e27c1e74f715",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "465ed525-c9b6-49f8-a8d7-e27c1e74f715",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:03:47.202-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/b3d8914b-a5fb-47d1-b829-3b0dd4c3ba1e"
+        },
+        "effectiveDateTime": "2019-09-30T16:34:40+00:00",
+        "issued": "2019-09-30T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 77.84695084261122,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/331e5d97-5600-407a-9dd9-cc9d7b3bda32",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "331e5d97-5600-407a-9dd9-cc9d7b3bda32",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:03:14.460-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/e9ee926c-556f-4e8f-8377-573359530197"
+        },
+        "effectiveDateTime": "2019-12-31T16:34:40+00:00",
+        "issued": "2019-12-31T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 93.64819102948019,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/8a28f942-99b7-4c4c-b932-de2cefe053c0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "8a28f942-99b7-4c4c-b932-de2cefe053c0",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:59:34.904-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/02edbb2a-96cb-4294-a373-afaac9881b94"
+        },
+        "effectiveDateTime": "2020-10-05T16:34:40+00:00",
+        "issued": "2020-10-05T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 82.90576546885916,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/4bd6cb59-66ba-4a9c-8b54-9c68edb58369",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "4bd6cb59-66ba-4a9c-8b54-9c68edb58369",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:59:05.939-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/3f14e62a-fb75-46b1-a046-3ca05e737ff3"
+        },
+        "effectiveDateTime": "2020-12-30T16:34:40+00:00",
+        "issued": "2020-12-30T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 82.69682508130634,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Observation/423c29b6-c41f-4838-bca9-a346a27d7fe0",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "423c29b6-c41f-4838-bca9-a346a27d7fe0",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:09:41.033-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2339-0",
+              "display": "Glucose"
+            }
+          ],
+          "text": "Glucose"
+        },
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "encounter": {
+          "reference": "Encounter/d6a4ebcc-f8ef-4c1e-b56c-9bc30a4548af"
+        },
+        "effectiveDateTime": "2021-01-11T16:34:40+00:00",
+        "issued": "2021-01-11T16:34:40.946+00:00",
+        "valueQuantity": {
+          "value": 82.69682508130634,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    }
+  ]
+}

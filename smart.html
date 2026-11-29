@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Group 128 · SMART launch</title>
+<style>
+  body{font:15px/1.5 system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 16px;color:#1d2433;background:#fff}
+  h1{font-size:1.3rem} code{background:#f2f4f7;padding:0 .3em;border-radius:4px}
+  .ok{color:#0a6b3d}.err{color:#a1261b} table{border-collapse:collapse;width:100%} td,th{border-bottom:1px solid #e3e6ea;padding:.35rem .5rem;text-align:left}
+  .note{font-size:.85rem;color:#5b6475}
+</style>
+</head>
+<body>
+<h1>SMART on FHIR launch — backend verification</h1>
+<p class="note">Read-only. Synthetic sandbox data only. Tokens stay in this tab's session storage and are never displayed or logged.</p>
+<p id="status">Starting…</p>
+<div id="out" hidden></div>
+<p><button id="standalone" hidden>Start standalone launch (SMART Health IT sandbox)</button></p>
+<script type="module">
+import { buildAuthorize, completeAuthorize } from './src/smart/smart.js';
+import { createFhirClient, loadDashboard } from './src/fhir/client.js';
+
+const CLIENT_ID = 'group128-dashboard';
+const REDIRECT = location.origin + location.pathname;
+// Default standalone target: launcher sim with the demo patient pre-selected.
+const DEMO_SIM = 'WzMsIjliZjU5NzE1LTI0NmYtNGNlMi04NWE2LTU4YzE3NTdmOGQyMSIsIiIsIiIsMSwxXQ';
+const DEFAULT_ISS = `https://launch.smarthealthit.org/v/r4/sim/${DEMO_SIM}/fhir`;
+const KEY = 'g128.smart.pending', SESSION = 'g128.smart.session';
+const $ = (s) => document.querySelector(s);
+const status = (t, cls = '') => { $('#status').textContent = t; $('#status').className = cls; };
+const store = { get(k) { try { return JSON.parse(sessionStorage.getItem(k)); } catch { return null; } },
+                set(k, v) { try { sessionStorage.setItem(k, JSON.stringify(v)); } catch {} },
+                del(k) { try { sessionStorage.removeItem(k); } catch {} } };
+
+async function start(iss, launch) {
+  status('Redirecting to authorization server…');
+  const { url, pending } = await buildAuthorize({ iss, clientId: CLIENT_ID, redirectUri: REDIRECT, launch });
+  store.set(KEY, pending);
+  location.assign(url);
+}
+
+function render(d) {
+  const h = d.series.hba1c.points;
+  const rows = Object.values(d.series).map((s) => {
+    const last = s.points.at(-1);
+    return `<tr><td>${s.label}</td><td>${s.points.length}</td><td>${last ? `${last.value} ${last.unit} (${last.effective.slice(0, 10)})` : '—'}</td></tr>`;
+  }).join('');
+  const out = $('#out');
+  out.innerHTML = `
+    <p><strong>${d.patient.displayName}</strong> · ${d.patient.gender} · age ${d.patient.ageYears ?? '—'} · <code>Patient/${d.patient.provenance.id}</code></p>
+    <table><thead><tr><th>Measure</th><th>Points</th><th>Latest</th></tr></thead><tbody>${rows}</tbody></table>
+    <p>Active medications: ${d.activeMedications.length} · Recent encounters: ${d.recentEncounters.length} · Unsupported records: ${d.unsupported.length}</p>
+    <p class="note">HbA1c first → last: ${h[0] ? `${h[0].value}% → ${h.at(-1).value}%` : 'no data'} · contract v${d.contractVersion} · source ${d.patient.provenance.source}</p>`;
+  out.hidden = false;
+  window.dashboardData = d; // hand-off point for the front-end adapter
+  window.dispatchEvent(new CustomEvent('dashboard-data', { detail: d }));
+}
+
+async function main() {
+  const q = new URLSearchParams(location.search);
+  if (q.get('iss') && q.get('launch')) return start(q.get('iss'), q.get('launch'));   // EHR launch
+  if (q.get('code') || q.get('error')) {                                               // OAuth callback
+    const session = await completeAuthorize({ callbackUrl: location.href, pending: store.get(KEY) });
+    store.del(KEY);
+    store.set(SESSION, { iss: session.iss, patientId: session.patientId, accessToken: session.accessToken });
+    history.replaceState(null, '', REDIRECT); // drop ?code= from the address bar / history
+  }
+  const s = store.get(SESSION);
+  if (!s) {
+    status('Not launched yet.');
+    $('#standalone').hidden = false;
+    $('#standalone').onclick = () => start(DEFAULT_ISS, null).catch(fail);
+    return;
+  }
+  status('Authorized. Loading FHIR data…');
+  const d = await loadDashboard(createFhirClient({ baseUrl: s.iss, accessToken: s.accessToken }), s.patientId);
+  status(`Authorized (read-only). Retrieved ${new Date(d.retrievedAt).toLocaleString()}.`, 'ok');
+  render(d);
+}
+const fail = (e) => { status(`Error: ${e.message}`, 'err'); store.del(KEY); };
+main().catch(fail);
+</script>
+</body>
+</html>
