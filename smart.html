@@ -13,6 +13,7 @@
 </head>
 <body>
 <h1>SMART on FHIR launch — backend verification</h1>
+<p><a href="./">← Back to dashboard</a></p>
 <p class="note">Read-only. Synthetic sandbox data only. Tokens stay in this tab's session storage and are never displayed or logged.</p>
 <p id="status">Starting…</p>
 <div id="out" hidden></div>
@@ -65,7 +66,10 @@ async function main() {
     store.del(KEY);
     store.set(SESSION, { iss: session.iss, patientId: session.patientId, accessToken: session.accessToken });
     history.replaceState(null, '', REDIRECT); // drop ?code= from the address bar / history
+    location.replace('./'); // continue to the dashboard with the live session
+    return;
   }
+  if (q.get('start')) return start(DEFAULT_ISS, null);
   const s = store.get(SESSION);
   if (!s) {
     status('Not launched yet.');
