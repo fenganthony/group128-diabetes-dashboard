@@ -1,0 +1,1157 @@
+{
+ "contractVersion": "1.0",
+ "patient": {
+  "displayName": "Margery Gibson",
+  "birthDate": "1948-11-08",
+  "ageYears": 78,
+  "gender": "female",
+  "provenance": {
+   "resourceType": "Patient",
+   "id": "9bf59715-246f-4ce2-85a6-58c1757f8d21",
+   "source": "https://r4.smarthealthit.org"
+  }
+ },
+ "series": {
+  "hba1c": {
+   "measure": "hba1c",
+   "label": "HbA1c",
+   "points": [
+    {
+     "measure": "hba1c",
+     "value": 6,
+     "rawValue": 6.016353639263023,
+     "unit": "%",
+     "effective": "2011-06-06T16:34:40+00:00",
+     "loinc": "4548-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "479bd219-a327-4e99-b822-3666e7d05ab3",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "hba1c",
+     "value": 6,
+     "rawValue": 6.016353639263023,
+     "unit": "%",
+     "effective": "2011-08-08T16:34:40+00:00",
+     "loinc": "4548-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "b92d8252-dd11-42e8-81d7-4fbc9c12e5bb",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "hba1c",
+     "value": 6,
+     "rawValue": 6.016353639263023,
+     "unit": "%",
+     "effective": "2011-08-15T16:34:40+00:00",
+     "loinc": "4548-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "162dc442-07d3-4909-a4d4-68c1554850a2",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "hba1c",
+     "value": 6,
+     "rawValue": 6.016353639263023,
+     "unit": "%",
+     "effective": "2012-08-20T16:34:40+00:00",
+     "loinc": "4548-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "1b096ccc-0f85-45bc-8139-8f44aee2aa6e",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "hba1c",
+     "value": 6,
+     "rawValue": 6.016353639263023,
+     "unit": "%",
+     "effective": "2013-08-26T16:34:40+00:00",
+     "loinc": "4548-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "c6e1b23f-3dc6-41bd-9cac-28a4e5ef560b",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "hba1c",
+     "value": 6,
+     "rawValue": 6.016353639263023,
+     "unit": "%",
+     "effective": "2014-09-01T16:34:40+00:00",
+     "loinc": "4548-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "a350d6ef-bf36-4e83-83ae-0d8ea663ae02",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "hba1c",
+     "value": 5.6,
+     "rawValue": 5.584320793228178,
+     "unit": "%",
+     "effective": "2015-09-07T16:34:40+00:00",
+     "loinc": "4548-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "bc0e4dab-1e56-46b8-a641-8e4c61421d17",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "hba1c",
+     "value": 5.3,
+     "rawValue": 5.314300264456399,
+     "unit": "%",
+     "effective": "2016-09-12T16:34:40+00:00",
+     "loinc": "4548-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "1b41b5fc-0775-4433-8c3c-477a601591df",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "hba1c",
+     "value": 5.3,
+     "rawValue": 5.314300264456399,
+     "unit": "%",
+     "effective": "2017-09-18T16:34:40+00:00",
+     "loinc": "4548-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "42f553a5-3a45-427f-9ea6-defe4173fa40",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "hba1c",
+     "value": 5.3,
+     "rawValue": 5.314300264456399,
+     "unit": "%",
+     "effective": "2018-09-24T16:34:40+00:00",
+     "loinc": "4548-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "a42f0e64-f5aa-4302-9644-9d24bb91ebfd",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "hba1c",
+     "value": 5.3,
+     "rawValue": 5.314300264456399,
+     "unit": "%",
+     "effective": "2019-09-30T16:34:40+00:00",
+     "loinc": "4548-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "64184944-9f21-40ef-b5fa-adf7f1ac2902",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "hba1c",
+     "value": 5.3,
+     "rawValue": 5.314300264456399,
+     "unit": "%",
+     "effective": "2020-10-05T16:34:40+00:00",
+     "loinc": "4548-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "03b06cc2-8447-4e7a-b10b-fb8767649385",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "hba1c",
+     "value": 5.3,
+     "rawValue": 5.314300264456399,
+     "unit": "%",
+     "effective": "2021-01-11T16:34:40+00:00",
+     "loinc": "4548-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "5bfc774d-ab60-464c-bfd8-e0a3718562af",
+      "source": "https://r4.smarthealthit.org"
+     }
+    }
+   ]
+  },
+  "glucose": {
+   "measure": "glucose",
+   "label": "Glucose",
+   "points": [
+    {
+     "measure": "glucose",
+     "value": 94,
+     "rawValue": 94.03117346500946,
+     "unit": "mg/dL",
+     "effective": "2011-06-06T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "80745b28-ae09-4929-9161-9ff13417cc42",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 99,
+     "rawValue": 98.50966036316468,
+     "unit": "mg/dL",
+     "effective": "2011-08-08T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "dae70c77-a212-46f2-9bbb-e878e3291689",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 87,
+     "rawValue": 86.89307989745137,
+     "unit": "mg/dL",
+     "effective": "2011-08-15T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "c91595bd-cdb7-4663-bd12-a5c73575aa32",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 72,
+     "rawValue": 71.51053117609375,
+     "unit": "mg/dL",
+     "effective": "2012-01-02T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "f3123c4f-123a-47c4-b228-2a95eb8b1614",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 96,
+     "rawValue": 95.87497421698899,
+     "unit": "mg/dL",
+     "effective": "2012-08-20T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "45b77267-622e-4a57-adc8-97acd2b44ce0",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 70,
+     "rawValue": 69.99327973275112,
+     "unit": "mg/dL",
+     "effective": "2013-01-01T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "c0ea383c-149e-4120-b7a2-641033b7ea61",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 87,
+     "rawValue": 86.96701159634785,
+     "unit": "mg/dL",
+     "effective": "2013-08-26T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "1681f914-e302-4754-98e6-a8d16ab36314",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 75,
+     "rawValue": 75.44957159558768,
+     "unit": "mg/dL",
+     "effective": "2014-01-01T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "7e8ae538-4223-44e2-880e-d2f594c4e0c9",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 87,
+     "rawValue": 87.15638781780365,
+     "unit": "mg/dL",
+     "effective": "2014-09-01T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "91418142-dd28-466a-bc8f-98c98eea06a2",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 69,
+     "rawValue": 68.83184887001205,
+     "unit": "mg/dL",
+     "effective": "2015-01-01T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "32c26fae-16ff-4424-8775-3752363e9cbe",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 96,
+     "rawValue": 96.34409276623396,
+     "unit": "mg/dL",
+     "effective": "2015-09-07T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "85fd75c1-8369-4919-b424-2f0377a7ce26",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 87,
+     "rawValue": 87.13590202114457,
+     "unit": "mg/dL",
+     "effective": "2016-01-01T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "6c97e76e-e952-4632-8694-bb6699d472c9",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 93,
+     "rawValue": 93.42466393301565,
+     "unit": "mg/dL",
+     "effective": "2016-09-12T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "dd49bd5d-820d-4c1c-a1d3-c9f1975af911",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 67,
+     "rawValue": 67.21843324340068,
+     "unit": "mg/dL",
+     "effective": "2016-12-31T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "57ea4d6a-1395-479b-9f1c-5c3edfe6f4e3",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 69,
+     "rawValue": 68.79806864326164,
+     "unit": "mg/dL",
+     "effective": "2017-09-18T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "fc13c6ba-1312-4646-8bbb-71ddb30e47b0",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 79,
+     "rawValue": 78.75904346190897,
+     "unit": "mg/dL",
+     "effective": "2017-12-31T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "d58c8eab-1243-4b09-9f9b-5b2b32b2824d",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 77,
+     "rawValue": 76.94252828668655,
+     "unit": "mg/dL",
+     "effective": "2018-09-24T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "960d7c03-0b7b-4ae1-abf3-cd4a02449d9d",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 91,
+     "rawValue": 91.36409298282581,
+     "unit": "mg/dL",
+     "effective": "2018-12-31T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "aedc22f9-7b3b-41a1-9713-6ceefd6f0c6b",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 78,
+     "rawValue": 77.84695084261122,
+     "unit": "mg/dL",
+     "effective": "2019-09-30T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "465ed525-c9b6-49f8-a8d7-e27c1e74f715",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 94,
+     "rawValue": 93.64819102948019,
+     "unit": "mg/dL",
+     "effective": "2019-12-31T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "331e5d97-5600-407a-9dd9-cc9d7b3bda32",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 83,
+     "rawValue": 82.90576546885916,
+     "unit": "mg/dL",
+     "effective": "2020-10-05T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "8a28f942-99b7-4c4c-b932-de2cefe053c0",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 83,
+     "rawValue": 82.69682508130634,
+     "unit": "mg/dL",
+     "effective": "2020-12-30T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "4bd6cb59-66ba-4a9c-8b54-9c68edb58369",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "glucose",
+     "value": 83,
+     "rawValue": 82.69682508130634,
+     "unit": "mg/dL",
+     "effective": "2021-01-11T16:34:40+00:00",
+     "loinc": "2339-0",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "423c29b6-c41f-4838-bca9-a346a27d7fe0",
+      "source": "https://r4.smarthealthit.org"
+     }
+    }
+   ]
+  },
+  "bmi": {
+   "measure": "bmi",
+   "label": "BMI",
+   "points": [
+    {
+     "measure": "bmi",
+     "value": 30.1,
+     "rawValue": 30.06541455705209,
+     "unit": "kg/m2",
+     "effective": "2011-06-06T16:34:40+00:00",
+     "loinc": "39156-5",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "87940ab4-f80b-4c0f-a060-fa04255a76af",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "bmi",
+     "value": 30.1,
+     "rawValue": 30.06541455705209,
+     "unit": "kg/m2",
+     "effective": "2011-08-08T16:34:40+00:00",
+     "loinc": "39156-5",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "d50f8515-e811-488d-914e-78f08a9427b6",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "bmi",
+     "value": 30.1,
+     "rawValue": 30.06541455705209,
+     "unit": "kg/m2",
+     "effective": "2011-08-15T16:34:40+00:00",
+     "loinc": "39156-5",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "4e59aa7c-9f16-46b8-9541-b7927004e505",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "bmi",
+     "value": 30.1,
+     "rawValue": 30.06541455705209,
+     "unit": "kg/m2",
+     "effective": "2012-08-20T16:34:40+00:00",
+     "loinc": "39156-5",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "0df13001-7b84-4b27-b5af-32899ab6eac3",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "bmi",
+     "value": 30.1,
+     "rawValue": 30.06541455705209,
+     "unit": "kg/m2",
+     "effective": "2013-08-26T16:34:40+00:00",
+     "loinc": "39156-5",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "dd0a15d0-d374-4153-81a7-065abde00145",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "bmi",
+     "value": 30.1,
+     "rawValue": 30.06541455705209,
+     "unit": "kg/m2",
+     "effective": "2014-09-01T16:34:40+00:00",
+     "loinc": "39156-5",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "a1f16c05-cea8-47c9-9cad-3aa59f29aec0",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "bmi",
+     "value": 28.3,
+     "rawValue": 28.337283172912713,
+     "unit": "kg/m2",
+     "effective": "2015-09-07T16:34:40+00:00",
+     "loinc": "39156-5",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "62f591c2-3ed5-4aa6-b2de-b654f9586e9c",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "bmi",
+     "value": 27.3,
+     "rawValue": 27.257201057825597,
+     "unit": "kg/m2",
+     "effective": "2016-09-12T16:34:40+00:00",
+     "loinc": "39156-5",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "c8f9117d-82f5-4520-9f84-00c89f6f98ae",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "bmi",
+     "value": 27.3,
+     "rawValue": 27.257201057825597,
+     "unit": "kg/m2",
+     "effective": "2017-09-18T16:34:40+00:00",
+     "loinc": "39156-5",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "6145bcd0-0708-4834-8a40-370252cf1e14",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "bmi",
+     "value": 27.3,
+     "rawValue": 27.257201057825597,
+     "unit": "kg/m2",
+     "effective": "2018-09-24T16:34:40+00:00",
+     "loinc": "39156-5",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "4e0fada1-4b17-4faa-b4ef-e3e71d65f2f3",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "bmi",
+     "value": 27.3,
+     "rawValue": 27.257201057825597,
+     "unit": "kg/m2",
+     "effective": "2019-09-30T16:34:40+00:00",
+     "loinc": "39156-5",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "6f098421-d824-4422-8261-35ffbabca24f",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "bmi",
+     "value": 27.3,
+     "rawValue": 27.257201057825597,
+     "unit": "kg/m2",
+     "effective": "2020-10-05T16:34:40+00:00",
+     "loinc": "39156-5",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "3df188b3-0686-41b3-b60b-f40665b47fd0",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "bmi",
+     "value": 27.3,
+     "rawValue": 27.257201057825597,
+     "unit": "kg/m2",
+     "effective": "2021-01-11T16:34:40+00:00",
+     "loinc": "39156-5",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "e154ebf3-d9b5-4b2e-a3f1-25563f53da9c",
+      "source": "https://r4.smarthealthit.org"
+     }
+    }
+   ]
+  },
+  "systolic": {
+   "measure": "systolic",
+   "label": "Systolic BP",
+   "points": [
+    {
+     "measure": "systolic",
+     "value": 189,
+     "rawValue": 188.679980576256,
+     "unit": "mm[Hg]",
+     "effective": "2011-06-06T16:34:40+00:00",
+     "loinc": "8480-6",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "8cd46ca5-156b-43a8-a23a-6f81c6322011",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "systolic",
+     "value": 184,
+     "rawValue": 184.29796524228965,
+     "unit": "mm[Hg]",
+     "effective": "2011-08-08T16:34:40+00:00",
+     "loinc": "8480-6",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "e193b7ec-20b2-4a91-b3e3-1142f02a213f",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "systolic",
+     "value": 154,
+     "rawValue": 154.20481236423464,
+     "unit": "mm[Hg]",
+     "effective": "2011-08-15T16:34:40+00:00",
+     "loinc": "8480-6",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "ad571c95-2891-4a45-bc95-2de2714d98b4",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "systolic",
+     "value": 197,
+     "rawValue": 196.7271463569846,
+     "unit": "mm[Hg]",
+     "effective": "2012-08-20T16:34:40+00:00",
+     "loinc": "8480-6",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "1d285c31-bd75-4645-97f7-d95584ee9258",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "systolic",
+     "value": 164,
+     "rawValue": 164.02381889504733,
+     "unit": "mm[Hg]",
+     "effective": "2013-08-26T16:34:40+00:00",
+     "loinc": "8480-6",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "960a1f2e-ca4f-407d-af33-fdcbf679da6b",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "systolic",
+     "value": 165,
+     "rawValue": 165.14912563910485,
+     "unit": "mm[Hg]",
+     "effective": "2014-09-01T16:34:40+00:00",
+     "loinc": "8480-6",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "34cc9c18-6ec2-445d-a91c-a5911ae9f59f",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "systolic",
+     "value": 183,
+     "rawValue": 183.2848925636527,
+     "unit": "mm[Hg]",
+     "effective": "2015-09-07T16:34:40+00:00",
+     "loinc": "8480-6",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "301c0163-3c05-4cbe-886e-2a0898b77329",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "systolic",
+     "value": 182,
+     "rawValue": 182.21497670993077,
+     "unit": "mm[Hg]",
+     "effective": "2016-09-12T16:34:40+00:00",
+     "loinc": "8480-6",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "15951da8-58b5-4ce7-a86d-b1914cfcd6cc",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "systolic",
+     "value": 173,
+     "rawValue": 173.24150395904638,
+     "unit": "mm[Hg]",
+     "effective": "2017-09-18T16:34:40+00:00",
+     "loinc": "8480-6",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "b4317427-0452-41d0-9de9-e3c9952260b6",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "systolic",
+     "value": 176,
+     "rawValue": 176.28075682009603,
+     "unit": "mm[Hg]",
+     "effective": "2018-09-24T16:34:40+00:00",
+     "loinc": "8480-6",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "ab177ff1-f19c-4d28-91f5-8cbc46f0ceb6",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "systolic",
+     "value": 164,
+     "rawValue": 163.6538049248557,
+     "unit": "mm[Hg]",
+     "effective": "2019-09-30T16:34:40+00:00",
+     "loinc": "8480-6",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "1b7c4ede-36e8-48f8-9545-5ec9df687c8a",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "systolic",
+     "value": 157,
+     "rawValue": 156.54575946173742,
+     "unit": "mm[Hg]",
+     "effective": "2020-10-05T16:34:40+00:00",
+     "loinc": "8480-6",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "000f68ed-3e32-4e45-9622-1e4e5e9e925e",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "systolic",
+     "value": 150,
+     "rawValue": 150.18631478930004,
+     "unit": "mm[Hg]",
+     "effective": "2021-01-11T16:34:40+00:00",
+     "loinc": "8480-6",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "dc465977-dd27-4aef-8cf1-ad10c0c8f599",
+      "source": "https://r4.smarthealthit.org"
+     }
+    }
+   ]
+  },
+  "diastolic": {
+   "measure": "diastolic",
+   "label": "Diastolic BP",
+   "points": [
+    {
+     "measure": "diastolic",
+     "value": 117,
+     "rawValue": 116.88054226148434,
+     "unit": "mm[Hg]",
+     "effective": "2011-06-06T16:34:40+00:00",
+     "loinc": "8462-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "8cd46ca5-156b-43a8-a23a-6f81c6322011",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "diastolic",
+     "value": 107,
+     "rawValue": 106.6533549770809,
+     "unit": "mm[Hg]",
+     "effective": "2011-08-08T16:34:40+00:00",
+     "loinc": "8462-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "e193b7ec-20b2-4a91-b3e3-1142f02a213f",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "diastolic",
+     "value": 118,
+     "rawValue": 118.25864822505055,
+     "unit": "mm[Hg]",
+     "effective": "2011-08-15T16:34:40+00:00",
+     "loinc": "8462-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "ad571c95-2891-4a45-bc95-2de2714d98b4",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "diastolic",
+     "value": 110,
+     "rawValue": 110.15086267981687,
+     "unit": "mm[Hg]",
+     "effective": "2012-08-20T16:34:40+00:00",
+     "loinc": "8462-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "1d285c31-bd75-4645-97f7-d95584ee9258",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "diastolic",
+     "value": 108,
+     "rawValue": 108.44627959344378,
+     "unit": "mm[Hg]",
+     "effective": "2013-08-26T16:34:40+00:00",
+     "loinc": "8462-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "960a1f2e-ca4f-407d-af33-fdcbf679da6b",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "diastolic",
+     "value": 106,
+     "rawValue": 106.15716346943468,
+     "unit": "mm[Hg]",
+     "effective": "2014-09-01T16:34:40+00:00",
+     "loinc": "8462-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "34cc9c18-6ec2-445d-a91c-a5911ae9f59f",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "diastolic",
+     "value": 112,
+     "rawValue": 111.64121671279358,
+     "unit": "mm[Hg]",
+     "effective": "2015-09-07T16:34:40+00:00",
+     "loinc": "8462-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "301c0163-3c05-4cbe-886e-2a0898b77329",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "diastolic",
+     "value": 102,
+     "rawValue": 101.53317237633853,
+     "unit": "mm[Hg]",
+     "effective": "2016-09-12T16:34:40+00:00",
+     "loinc": "8462-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "15951da8-58b5-4ce7-a86d-b1914cfcd6cc",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "diastolic",
+     "value": 112,
+     "rawValue": 111.89584816278227,
+     "unit": "mm[Hg]",
+     "effective": "2017-09-18T16:34:40+00:00",
+     "loinc": "8462-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "b4317427-0452-41d0-9de9-e3c9952260b6",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "diastolic",
+     "value": 101,
+     "rawValue": 101.3985685327982,
+     "unit": "mm[Hg]",
+     "effective": "2018-09-24T16:34:40+00:00",
+     "loinc": "8462-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "ab177ff1-f19c-4d28-91f5-8cbc46f0ceb6",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "diastolic",
+     "value": 104,
+     "rawValue": 104.43910840145001,
+     "unit": "mm[Hg]",
+     "effective": "2019-09-30T16:34:40+00:00",
+     "loinc": "8462-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "1b7c4ede-36e8-48f8-9545-5ec9df687c8a",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "diastolic",
+     "value": 100,
+     "rawValue": 100.40835662512477,
+     "unit": "mm[Hg]",
+     "effective": "2020-10-05T16:34:40+00:00",
+     "loinc": "8462-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "000f68ed-3e32-4e45-9622-1e4e5e9e925e",
+      "source": "https://r4.smarthealthit.org"
+     }
+    },
+    {
+     "measure": "diastolic",
+     "value": 111,
+     "rawValue": 110.91150215987494,
+     "unit": "mm[Hg]",
+     "effective": "2021-01-11T16:34:40+00:00",
+     "loinc": "8462-4",
+     "provenance": {
+      "resourceType": "Observation",
+      "id": "dc465977-dd27-4aef-8cf1-ad10c0c8f599",
+      "source": "https://r4.smarthealthit.org"
+     }
+    }
+   ]
+  }
+ },
+ "activeMedications": [
+  {
+   "name": "120 ACTUAT Fluticasone propionate 0.044 MG/ACTUAT Metered Dose Inhaler",
+   "status": "active",
+   "authoredOn": "1950-11-15T16:34:40+00:00",
+   "provenance": {
+    "resourceType": "MedicationRequest",
+    "id": "82e787f6-21dd-43e0-96e4-9daea4433d1a",
+    "source": "https://r4.smarthealthit.org"
+   }
+  },
+  {
+   "name": "200 ACTUAT Albuterol 0.09 MG/ACTUAT Metered Dose Inhaler",
+   "status": "active",
+   "authoredOn": "1950-11-15T16:34:40+00:00",
+   "provenance": {
+    "resourceType": "MedicationRequest",
+    "id": "feac2c45-1ea8-4cc2-9560-8150cbe802ec",
+    "source": "https://r4.smarthealthit.org"
+   }
+  },
+  {
+   "name": "24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet",
+   "status": "active",
+   "authoredOn": "1985-02-04T16:34:40+00:00",
+   "provenance": {
+    "resourceType": "MedicationRequest",
+    "id": "2fc69517-6bba-40ab-b9d6-26eec09a6280",
+    "source": "https://r4.smarthealthit.org"
+   }
+  },
+  {
+   "name": "Alendronic acid 10 MG Oral Tablet",
+   "status": "active",
+   "authoredOn": "2019-09-30T16:34:40+00:00",
+   "provenance": {
+    "resourceType": "MedicationRequest",
+    "id": "bfb560cd-369e-4c1e-8073-dc64e32ef117",
+    "source": "https://r4.smarthealthit.org"
+   }
+  },
+  {
+   "name": "Hydrochlorothiazide 25 MG",
+   "status": "active",
+   "authoredOn": "1967-06-19T16:34:40+00:00",
+   "provenance": {
+    "resourceType": "MedicationRequest",
+    "id": "3aa9f06d-a98e-4b41-a385-28d716ac2671",
+    "source": "https://r4.smarthealthit.org"
+   }
+  },
+  {
+   "name": "Simvistatin 10 MG",
+   "status": "active",
+   "authoredOn": "2020-12-30T16:34:40+00:00",
+   "provenance": {
+    "resourceType": "MedicationRequest",
+    "id": "08cbb8f0-9d3f-4e58-b729-f765bd578652",
+    "source": "https://r4.smarthealthit.org"
+   }
+  },
+  {
+   "name": "Vitamin B 12 5 MG/ML Injectable Solution",
+   "status": "active",
+   "authoredOn": "1982-02-01T16:34:40+00:00",
+   "provenance": {
+    "resourceType": "MedicationRequest",
+    "id": "65e3eaa5-c027-4ded-895a-a5aea7f221a1",
+    "source": "https://r4.smarthealthit.org"
+   }
+  }
+ ],
+ "recentEncounters": [
+  {
+   "type": "Encounter for check up (procedure)",
+   "classCode": "AMB",
+   "start": "2021-01-11T16:34:40+00:00",
+   "end": "2021-01-11T16:49:40+00:00",
+   "status": "finished",
+   "provenance": {
+    "resourceType": "Encounter",
+    "id": "d6a4ebcc-f8ef-4c1e-b56c-9bc30a4548af",
+    "source": "https://r4.smarthealthit.org"
+   }
+  },
+  {
+   "type": "Follow-up encounter",
+   "classCode": "AMB",
+   "start": "2020-12-30T16:34:40+00:00",
+   "end": "2020-12-30T16:49:40+00:00",
+   "status": "finished",
+   "provenance": {
+    "resourceType": "Encounter",
+    "id": "3f14e62a-fb75-46b1-a046-3ca05e737ff3",
+    "source": "https://r4.smarthealthit.org"
+   }
+  },
+  {
+   "type": "Encounter for symptom",
+   "classCode": "AMB",
+   "start": "2020-12-24T16:34:40+00:00",
+   "end": "2020-12-24T16:49:40+00:00",
+   "status": "finished",
+   "provenance": {
+    "resourceType": "Encounter",
+    "id": "0ae41199-2360-4e15-8401-eebff2b8b1e9",
+    "source": "https://r4.smarthealthit.org"
+   }
+  },
+  {
+   "type": "Encounter for check up (procedure)",
+   "classCode": "AMB",
+   "start": "2020-10-05T16:34:40+00:00",
+   "end": "2020-10-05T16:49:40+00:00",
+   "status": "finished",
+   "provenance": {
+    "resourceType": "Encounter",
+    "id": "02edbb2a-96cb-4294-a373-afaac9881b94",
+    "source": "https://r4.smarthealthit.org"
+   }
+  },
+  {
+   "type": "Follow-up encounter",
+   "classCode": "AMB",
+   "start": "2019-12-31T16:34:40+00:00",
+   "end": "2019-12-31T16:49:40+00:00",
+   "status": "finished",
+   "provenance": {
+    "resourceType": "Encounter",
+    "id": "e9ee926c-556f-4e8f-8377-573359530197",
+    "source": "https://r4.smarthealthit.org"
+   }
+  }
+ ],
+ "unsupported": [],
+ "retrievedAt": "2026-11-29T11:50:00.000Z"
+}
