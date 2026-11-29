@@ -1,0 +1,344 @@
+{
+  "resourceType": "Bundle",
+  "id": "3df8fa3d-94cf-4c29-9a77-294a6afd5124",
+  "meta": {
+    "lastUpdated": "2026-11-28T22:50:07.641-05:00"
+  },
+  "type": "searchset",
+  "total": 50,
+  "link": [
+    {
+      "relation": "self",
+      "url": "https://r4.smarthealthit.org/Encounter?_count=5&_sort=-date&patient=9bf59715-246f-4ce2-85a6-58c1757f8d21"
+    },
+    {
+      "relation": "next",
+      "url": "https://r4.smarthealthit.org?_getpages=3df8fa3d-94cf-4c29-9a77-294a6afd5124&_getpagesoffset=5&_count=5&_pretty=true&_bundletype=searchset"
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Encounter/d6a4ebcc-f8ef-4c1e-b56c-9bc30a4548af",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "d6a4ebcc-f8ef-4c1e-b56c-9bc30a4548af",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:56:56.054-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB"
+        },
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "185349003",
+                "display": "Encounter for check up (procedure)"
+              }
+            ],
+            "text": "Encounter for check up (procedure)"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "participant": [
+          {
+            "individual": {
+              "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+            }
+          }
+        ],
+        "period": {
+          "start": "2021-01-11T16:34:40+00:00",
+          "end": "2021-01-11T16:49:40+00:00"
+        },
+        "serviceProvider": {
+          "reference": "Organization/69176529-fd1f-3b3f-abce-a0a3626769eb"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Encounter/3f14e62a-fb75-46b1-a046-3ca05e737ff3",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "3f14e62a-fb75-46b1-a046-3ca05e737ff3",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:56:58.857-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB"
+        },
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "390906007",
+                "display": "Follow-up encounter"
+              }
+            ],
+            "text": "Follow-up encounter"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "participant": [
+          {
+            "individual": {
+              "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+            }
+          }
+        ],
+        "period": {
+          "start": "2020-12-30T16:34:40+00:00",
+          "end": "2020-12-30T16:49:40+00:00"
+        },
+        "reasonCode": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "55822004",
+                "display": "Hyperlipidemia"
+              }
+            ]
+          }
+        ],
+        "serviceProvider": {
+          "reference": "Organization/69176529-fd1f-3b3f-abce-a0a3626769eb"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Encounter/0ae41199-2360-4e15-8401-eebff2b8b1e9",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "0ae41199-2360-4e15-8401-eebff2b8b1e9",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T03:01:32.973-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB"
+        },
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "185345009",
+                "display": "Encounter for symptom"
+              }
+            ],
+            "text": "Encounter for symptom"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "participant": [
+          {
+            "individual": {
+              "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+            }
+          }
+        ],
+        "period": {
+          "start": "2020-12-24T16:34:40+00:00",
+          "end": "2020-12-24T16:49:40+00:00"
+        },
+        "reasonCode": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "195662009",
+                "display": "Acute viral pharyngitis (disorder)"
+              }
+            ]
+          }
+        ],
+        "serviceProvider": {
+          "reference": "Organization/69176529-fd1f-3b3f-abce-a0a3626769eb"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Encounter/02edbb2a-96cb-4294-a373-afaac9881b94",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "02edbb2a-96cb-4294-a373-afaac9881b94",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:57:26.753-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB"
+        },
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "185349003",
+                "display": "Encounter for check up (procedure)"
+              }
+            ],
+            "text": "Encounter for check up (procedure)"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "participant": [
+          {
+            "individual": {
+              "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+            }
+          }
+        ],
+        "period": {
+          "start": "2020-10-05T16:34:40+00:00",
+          "end": "2020-10-05T16:49:40+00:00"
+        },
+        "serviceProvider": {
+          "reference": "Organization/69176529-fd1f-3b3f-abce-a0a3626769eb"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    },
+    {
+      "fullUrl": "https://r4.smarthealthit.org/Encounter/e9ee926c-556f-4e8f-8377-573359530197",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "e9ee926c-556f-4e8f-8377-573359530197",
+        "meta": {
+          "versionId": "4",
+          "lastUpdated": "2021-04-07T02:58:03.431-04:00",
+          "tag": [
+            {
+              "system": "https://smarthealthit.org/tags",
+              "code": "synthea-5-2019"
+            }
+          ]
+        },
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB"
+        },
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "390906007",
+                "display": "Follow-up encounter"
+              }
+            ],
+            "text": "Follow-up encounter"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/9bf59715-246f-4ce2-85a6-58c1757f8d21"
+        },
+        "participant": [
+          {
+            "individual": {
+              "reference": "Practitioner/7f01c91e-c9a8-453b-aba3-7ebb55556199"
+            }
+          }
+        ],
+        "period": {
+          "start": "2019-12-31T16:34:40+00:00",
+          "end": "2019-12-31T16:49:40+00:00"
+        },
+        "reasonCode": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "55822004",
+                "display": "Hyperlipidemia"
+              }
+            ]
+          }
+        ],
+        "serviceProvider": {
+          "reference": "Organization/69176529-fd1f-3b3f-abce-a0a3626769eb"
+        }
+      },
+      "search": {
+        "mode": "match"
+      },
+      "response": {
+        "status": "200 OK",
+        "etag": "W/\"4\""
+      }
+    }
+  ]
+}

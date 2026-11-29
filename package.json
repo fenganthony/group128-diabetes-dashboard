@@ -1,0 +1,12 @@
+{
+  "name": "group128-diabetes-dashboard",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "description": "SMART on FHIR diabetes monitoring dashboard (Group 128)",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "e2e:sandbox": "node scripts/e2e-sandbox.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
