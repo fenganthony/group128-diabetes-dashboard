@@ -17,10 +17,16 @@
     <article class="skeleton"><span>Blood pressure</span><strong>…</strong><small>&nbsp;</small></article>
   </section>
   <section class="layout">
+<div class="trends">
     <article class="panel chart-panel"><div class="panel-head"><div><small>LONGITUDINAL REVIEW</small><h2>HbA1c trend</h2></div><span class="status" id="trendBadge" hidden></span></div>
       <svg id="hba1cChart" viewBox="0 0 720 270" role="img" aria-label="Loading HbA1c results"></svg>
       <div class="legend"><span><i></i> <span id="chartCount">Supported HbA1c observations</span></span><button id="openEvidence" type="button">View source evidence →</button></div>
     </article>
+    <article class="panel chart-panel glucose-panel"><div class="panel-head"><div><small>LONGITUDINAL REVIEW</small><h2>Glucose trend <span class="unit">mg/dL</span></h2></div><span class="status" id="glucoseBadge" hidden></span></div>
+      <svg id="glucoseChart" viewBox="0 0 720 270" role="img" aria-label="Loading glucose results"></svg>
+      <div class="legend"><span><i></i> <span id="glucoseCount">Supported glucose observations</span></span><button id="openGlucoseEvidence" type="button">View glucose sources →</button></div>
+    </article>
+    </div>
     <aside>
       <article class="panel"><small>REVIEW CUES</small><h2>Needs attention</h2><button class="cue" id="openEvidence2" type="button" hidden></button><div id="cueList"></div><p id="cueEmpty" class="empty-note" hidden>No review cues for the supported data.</p></article>
       <article class="panel meds"><small>ACTIVE MEDICATIONS</small><h2>MedicationRequest</h2><div id="medList"></div></article>

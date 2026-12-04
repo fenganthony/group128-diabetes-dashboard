@@ -5,8 +5,9 @@ modal.addEventListener('click',e=>{if(e.target===modal) modal.close()});
 const steps=[
   ['Patient overview','The dashboard begins with patient context and four priority diabetes measures.','.metrics'],
   ['Longitudinal trend','HbA1c values are shown with dates, units and a non-color trend indicator.','.chart-panel'],
+  ['Glucose trend','Glucose results use the same time scale and indicator, and each point links to its FHIR source.','.glucose-panel'],
   ['Transparent review cue','The rule describes a change without making a diagnosis or treatment recommendation.','.cue'],
-  ['FHIR source evidence','Each generated statement exposes the supporting observations, LOINC code and resource identifiers.','#evidence'],
+  ['FHIR source evidence','Each review statement shows the supporting observations, LOINC code and resource identifiers.','#evidence'],
   ['Medication and encounter context','The clinician can review explicit medication status and recent activity.','.meds']
 ];
 let step=-1,focus=null;const card=document.querySelector('#tourCard');

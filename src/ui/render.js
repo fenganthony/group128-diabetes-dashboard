@@ -9,6 +9,7 @@
  */
 import { computeCues } from './cues.js';
 import { chartGeometry } from './chart.js';
+import { glucoseSeriesEvidence, latestDelta } from './evidence.js';
 
 const SVGNS = 'http://www.w3.org/2000/svg';
 const $ = (/** @type {string} */ s) => /** @type {HTMLElement} */ (document.querySelector(s));
@@ -82,33 +83,44 @@ function renderMetrics(d) {
   ]));
 }
 
-/** @param {DashboardData} d @param {Cue|undefined} cue */
-function renderChart(d, cue) {
-  const pts = d.series.hba1c.points;
-  const svg = $('#hba1cChart');
-  const g = chartGeometry(pts);
+/**
+ * Draws one longitudinal series into an SVG (shared by HbA1c and glucose).
+ * @param {HTMLElement} svg
+ * @param {MeasurePoint[]} pts ascending by date
+ * @param {{label:string, step:number, decimals:number, fmt:(v:number)=>string, tick?:(v:number)=>string}} o
+ * @returns {boolean} false when there is nothing to draw
+ */
+function drawTrend(svg, pts, o) {
+  const g = chartGeometry(pts, { step: o.step });
   svg.replaceChildren();
-  const badge = $('#trendBadge');
   if (!g) {
-    svg.setAttribute('aria-label', 'No supported HbA1c results');
-    svg.append(s('text', { x: 360, y: 140, 'text-anchor': 'middle', class: 'chart-empty' }, ['No supported HbA1c results for this patient']));
-    badge.hidden = true;
-    return;
+    svg.setAttribute('aria-label', `No supported ${o.label} results`);
+    svg.append(s('text', { x: 360, y: 140, 'text-anchor': 'middle', class: 'chart-empty' }, [`No supported ${o.label} results for this patient`]));
+    return false;
   }
   const grid = s('g', { class: 'grid' }), labels = s('g', { class: 'labels' });
   for (const t of g.yTicks) {
     grid.append(s('line', { x1: 55, y1: t.y, x2: 690, y2: t.y }));
-    labels.append(s('text', { x: 10, y: t.y + 5 }, [`${t.value.toFixed(1)}%`]));
+    labels.append(s('text', { x: 10, y: t.y + 5 }, [(o.tick ?? o.fmt)(t.value)]));
   }
   g.xTicks.forEach((t, i) => labels.append(s('text', { x: t.x, y: 263, 'text-anchor': i === 0 ? 'start' : i === g.xTicks.length - 1 ? 'end' : 'middle' }, [fmtMonth(t.ms)])));
   const line = s('polyline', { points: g.dots.map((p) => `${p.x},${p.y}`).join(' ') });
   const dots = s('g', { class: 'dots' });
   g.dots.forEach((p, i) => dots.append(s('circle', { cx: p.x, cy: p.y, r: i === g.dots.length - 1 ? 7 : 6 }, [
-    s('title', {}, [`${fmtDate(p.point.effective)}: ${p.point.value}% (Observation/${p.point.provenance.id})`]),
+    s('title', {}, [`${fmtDate(p.point.effective)}: ${o.fmt(p.point.value)} (Observation/${p.point.provenance.id})`]),
   ])));
   svg.append(grid, labels, line, dots);
   const first = pts[0], lastP = pts.at(-1);
-  svg.setAttribute('aria-label', `HbA1c, ${pts.length} supported results from ${fmtDate(first.effective)} (${first.value}%) to ${fmtDate(lastP?.effective)} (${lastP?.value}%)`);
+  svg.setAttribute('aria-label', `${o.label}, ${pts.length} supported results from ${fmtDate(first.effective)} (${o.fmt(first.value)}) to ${fmtDate(lastP?.effective)} (${lastP ? o.fmt(lastP.value) : ''})`);
+  return true;
+}
+
+/** @param {DashboardData} d @param {Cue|undefined} cue */
+function renderChart(d, cue) {
+  const pts = d.series.hba1c.points;
+  const badge = $('#trendBadge');
+  const ok = drawTrend($('#hba1cChart'), pts, { label: 'HbA1c', step: 0.5, decimals: 1, fmt: (v) => `${v.toFixed(1)}%` });
+  if (!ok) { badge.hidden = true; return; }
   $('#chartCount').textContent = `${pts.length} supported HbA1c observations`;
   if (cue?.kind === 'change') {
     const [last, prev] = cue.evidence;
@@ -116,6 +128,18 @@ function renderChart(d, cue) {
     badge.textContent = `${delta > 0 ? '↑' : delta < 0 ? '↓' : '→'} ${Math.abs(delta).toFixed(1)} pts vs. previous`;
     badge.hidden = false;
   } else badge.hidden = true;
+}
+
+/** @param {DashboardData} d */
+function renderGlucose(d) {
+  const pts = d.series.glucose.points;
+  const badge = $('#glucoseBadge');
+  const ok = drawTrend($('#glucoseChart'), pts, { label: 'glucose', step: 10, decimals: 0, fmt: (v) => `${Math.round(v)} mg/dL`, tick: (v) => `${Math.round(v)}` });
+  $('#glucoseCount').textContent = ok ? `${pts.length} supported glucose observations` : 'No supported glucose observations';
+  /** @type {HTMLButtonElement} */ ($('#openGlucoseEvidence')).disabled = !ok;
+  const dl = latestDelta(pts, 0);
+  badge.hidden = !dl;
+  if (dl) badge.textContent = `${dl.arrow} ${Math.abs(dl.delta)} mg/dL vs. previous`;
 }
 
 /** @param {Cue} c */
@@ -164,8 +188,8 @@ function renderEncounters(d) {
   if (!d.recentEncounters.length) root.append(h('div', {}, [h('span', {}, ['No encounters found'])]));
 }
 
-/** @type {{cues: Cue[], ev: Cue|undefined}} */
-let current = { cues: [], ev: undefined };
+/** @type {{cues: Cue[], ev: Cue|undefined, glucose: Cue|undefined}} */
+let current = { cues: [], ev: undefined, glucose: undefined };
 let bound = false;
 
 /** @param {DashboardData} d */
@@ -175,18 +199,27 @@ export function render(d) {
   renderPatient(d);
   renderMetrics(d);
   renderChart(d, a1c);
+  renderGlucose(d);
   renderCues(cues);
   renderMeds(d);
   renderEncounters(d);
   // The two evidence buttons (wired by app.js) always show the HbA1c cue.
   const ev = a1c ?? cues[0];
   if (ev) fillEvidence(ev);
-  current = { cues, ev };
+  current = { cues, ev, glucose: glucoseSeriesEvidence(d.series.glucose.points) };
   if (!bound) {
     bound = true;
     for (const id of ['#openEvidence', '#openEvidence2']) {
       $(id).addEventListener('click', () => { const c = current.cues.find((x) => x.id === $(id).dataset.cue) ?? current.ev; if (c) fillEvidence(c); });
     }
+    // After any evidence view closes, the dialog returns to the HbA1c cue so
+    // the two HbA1c buttons and the guided demo always show the reviewed rule.
+    $('#evidence').addEventListener('close', () => { if (current.ev) fillEvidence(current.ev); });
+    $('#openGlucoseEvidence').addEventListener('click', () => {
+      if (!current.glucose?.evidence.length) return;
+      fillEvidence(current.glucose);
+      /** @type {HTMLDialogElement} */ ($('#evidence')).showModal();
+    });
   }
   /** @type {HTMLButtonElement} */ ($('#openEvidence')).disabled = !ev;
   $('#openEvidence').dataset.cue = ev?.id ?? '';
