@@ -36,3 +36,29 @@ export function latestDelta(points, decimals) {
   const delta = Math.round((/** @type {MeasurePoint} */ (points.at(-1)).value - /** @type {MeasurePoint} */ (points.at(-2)).value) * f) / f;
   return { arrow: delta > 0 ? '↑' : delta < 0 ? '↓' : '→', delta };
 }
+
+export const BP_SERIES_RULE =
+  'Lists every supported blood-pressure reading (systolic LOINC 8480-6 and diastolic 8462-4, mm[Hg]) shown in the chart, newest first. No comparison rule is applied.';
+
+/**
+ * Pairs systolic and diastolic points that come from the same Observation
+ * (one BP panel) into readings for the evidence table.
+ * @param {MeasurePoint[]} systolic ascending by date
+ * @param {MeasurePoint[]} diastolic ascending by date
+ * @returns {Cue}
+ */
+export function bpSeriesEvidence(systolic, diastolic) {
+  const dia = new Map(diastolic.map((p) => [`${p.provenance.id}|${p.effective}`, p]));
+  const readings = systolic.map((s) => {
+    const d = dia.get(`${s.provenance.id}|${s.effective}`);
+    return /** @type {MeasurePoint} */ ({ ...s, value: /** @type {any} */ (d ? `${s.value}/${d.value}` : `${s.value}/—`), loinc: d ? `${s.loinc} / ${d.loinc}` : s.loinc });
+  });
+  return {
+    id: 'bp-series',
+    kind: 'unavailable',
+    title: readings.length ? `Blood pressure readings (${readings.length})` : 'Blood pressure unavailable',
+    detail: readings.length ? 'All supported readings shown in the blood-pressure trend' : 'No supported result for this patient',
+    rule: BP_SERIES_RULE,
+    evidence: readings.reverse(),
+  };
+}

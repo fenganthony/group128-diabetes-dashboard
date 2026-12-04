@@ -27,12 +27,13 @@ This is a read-only SMART on FHIR app for reviewing a patient's diabetes measure
   Anything else is listed as unsupported, never guessed.
 - The dashboard shows:
   - a patient header and four summary cards;
-  - **HbA1c and glucose trend charts**, each with a text-and-arrow indicator;
+  - **HbA1c, glucose and blood-pressure trend charts**, each with a text-and-arrow indicator (blood pressure draws systolic as circles on a solid line and diastolic as squares on a dashed line);
   - one mentor-reviewed review cue (latest vs. previous HbA1c, direction only);
-  - an evidence dialog showing the Observation IDs behind the HbA1c cue and behind the glucose chart;
+  - an evidence dialog showing the Observation IDs behind the HbA1c cue and behind every glucose and blood-pressure point;
+  - a **data quality** panel: what is shown for each measure (LOINC code, unit, count, date range), what was left out and why, and whether every search was read to the end;
   - active medications and recent encounters;
   - loading, empty and error states;
-  - a six-step guided demo.
+  - an eight-step guided demo.
 - If no SMART session is active, the dashboard loads a **recorded snapshot** of the same sandbox data, built by the same code, so the public site works without a login. A badge in the patient area always shows which source is in use.
 
 ## Using the app
@@ -40,9 +41,10 @@ This is a read-only SMART on FHIR app for reviewing a patient's diabetes measure
 ### Quick review (no login)
 
 1. Open the live site. The patient area shows **Recorded snapshot**.
-2. Check the four summary cards, the HbA1c trend, and the glucose trend.
-3. Select **View source evidence** (HbA1c) or **View glucose sources** to see dates, values, LOINC codes and Observation IDs.
-4. Select **Start 2-minute guided demo** and step through all six steps.
+2. Check the four summary cards and the HbA1c, glucose and blood-pressure trends.
+3. Select **View source evidence** (HbA1c), **View glucose sources** or **View blood-pressure sources** to see dates, values, LOINC codes and Observation IDs.
+4. Scroll to **Data quality** to see what is shown and what was left out.
+5. Select **Start 2-minute guided demo** and step through all eight steps.
 
 ### Live SMART launch
 
@@ -58,7 +60,7 @@ Requires Node.js 18 or later. There are no npm dependencies.
 ```bash
 git clone https://github.com/fenganthony/group128-diabetes-dashboard.git
 cd group128-diabetes-dashboard
-npm test                 # 27 offline tests on recorded sandbox responses
+npm test                 # 32 offline tests on recorded sandbox responses
 npm run e2e:sandbox      # live check: discovery, authorization, token exchange, retrieval
 python3 -m http.server 8000   # then open http://localhost:8000/
 ```
@@ -79,7 +81,7 @@ GitHub Pages serves the repository root of `main`. `index.html` is the dashboard
 | `smart.html` | SMART launch / redirect page |
 | `src/smart/` | SMART App Launch client (PKCE, state, scope checks) |
 | `src/fhir/` | Data contract types, terminology dictionary, FHIR client, normalization |
-| `src/ui/` | Rendering, chart geometry, review cue, series evidence |
+| `src/ui/` | Rendering, chart geometry, review cue, series evidence, data quality summary |
 | `data/demo-snapshot.json` | Recorded sandbox snapshot used without a login |
 | `docs/data-contract.md` | Field-to-FHIR mapping, data minimization, errors |
 | `test/` | Tests and recorded FHIR fixtures |
@@ -87,7 +89,7 @@ GitHub Pages serves the repository root of `main`. `index.html` is the dashboard
 
 ## Scope and limitations
 
-**In scope:** one synthetic patient, read-only access, constrained terminology, HbA1c and glucose trends, evidence-linked review, medication and encounter context.
+**In scope:** one synthetic patient, read-only access, constrained terminology, HbA1c, glucose and blood-pressure trends, data quality summary, evidence-linked review, medication and encounter context.
 
 **Out of scope:** real clinical data, write-back, autonomous recommendations, and review rules that the mentor has not approved.
 

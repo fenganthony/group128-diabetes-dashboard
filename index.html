@@ -26,6 +26,10 @@
       <svg id="glucoseChart" viewBox="0 0 720 270" role="img" aria-label="Loading glucose results"></svg>
       <div class="legend"><span><i></i> <span id="glucoseCount">Supported glucose observations</span></span><button id="openGlucoseEvidence" type="button">View glucose sources →</button></div>
     </article>
+    <article class="panel chart-panel bp-panel"><div class="panel-head"><div><small>LONGITUDINAL REVIEW</small><h2>Blood pressure trend <span class="unit">mm[Hg]</span></h2></div><span class="status" id="bpBadge" hidden></span></div>
+      <svg id="bpChart" viewBox="0 0 720 270" role="img" aria-label="Loading blood-pressure results"></svg>
+      <div class="legend"><span><span class="key"><i></i> Systolic</span> <span class="key"><b class="sq"></b> Diastolic (dashed)</span> · <span id="bpCount">Supported blood-pressure readings</span></span><button id="openBpEvidence" type="button">View blood-pressure sources →</button></div>
+    </article>
     </div>
     <aside>
       <article class="panel"><small>REVIEW CUES</small><h2>Needs attention</h2><button class="cue" id="openEvidence2" type="button" hidden></button><div id="cueList"></div><p id="cueEmpty" class="empty-note" hidden>No review cues for the supported data.</p></article>
@@ -33,6 +37,10 @@
     </aside>
   </section>
   <section class="panel encounters"><div><small>RECENT ENCOUNTERS</small><h2>Clinical activity</h2></div><div id="encounterList" class="encounter-list"></div></section>
+  <section class="panel dq-panel" id="quality"><div class="panel-head"><div><small>DATA QUALITY</small><h2>What this dashboard shows</h2></div><span class="status ok" id="qualitySummary"></span></div>
+    <div class="scroll"><table><thead><tr><th>Measure</th><th>LOINC</th><th>Unit</th><th class="num">Shown</th><th>Date range</th></tr></thead><tbody id="qualityRows"></tbody></table></div>
+    <ul class="checks" id="qualityChecks"></ul>
+  </section>
   <p id="unsupportedNote" class="disclaimer" hidden></p>
   <p class="disclaimer">Educational prototype. This dashboard organizes synthetic records and does not diagnose disease or recommend treatment.</p>
 </main>

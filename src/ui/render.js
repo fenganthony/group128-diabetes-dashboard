@@ -8,8 +8,9 @@
  * @typedef {import('./cues.js').Cue} Cue
  */
 import { computeCues } from './cues.js';
-import { chartGeometry } from './chart.js';
-import { glucoseSeriesEvidence, latestDelta } from './evidence.js';
+import { chartGeometry, multiChartGeometry } from './chart.js';
+import { glucoseSeriesEvidence, bpSeriesEvidence, latestDelta } from './evidence.js';
+import { dataQuality } from './quality.js';
 
 const SVGNS = 'http://www.w3.org/2000/svg';
 const $ = (/** @type {string} */ s) => /** @type {HTMLElement} */ (document.querySelector(s));
@@ -142,6 +143,66 @@ function renderGlucose(d) {
   if (dl) badge.textContent = `${dl.arrow} ${Math.abs(dl.delta)} mg/dL vs. previous`;
 }
 
+/** @param {DashboardData} d */
+function renderBP(d) {
+  const sys = d.series.systolic.points, dia = d.series.diastolic.points;
+  const svg = $('#bpChart'), badge = $('#bpBadge');
+  const g = multiChartGeometry([sys, dia], { step: 10, ticks: 4 });
+  svg.replaceChildren();
+  /** @type {HTMLButtonElement} */ ($('#openBpEvidence')).disabled = !sys.length;
+  if (!g || !sys.length) {
+    svg.setAttribute('aria-label', 'No supported blood-pressure results');
+    svg.append(s('text', { x: 360, y: 140, 'text-anchor': 'middle', class: 'chart-empty' }, ['No supported blood-pressure results for this patient']));
+    $('#bpCount').textContent = 'No supported blood-pressure readings';
+    badge.hidden = true;
+    return;
+  }
+  const grid = s('g', { class: 'grid' }), labels = s('g', { class: 'labels' });
+  for (const t of g.yTicks) {
+    grid.append(s('line', { x1: 55, y1: t.y, x2: 690, y2: t.y }));
+    labels.append(s('text', { x: 10, y: t.y + 5 }, [`${Math.round(t.value)}`]));
+  }
+  g.xTicks.forEach((t, i) => labels.append(s('text', { x: t.x, y: 263, 'text-anchor': i === 0 ? 'start' : i === g.xTicks.length - 1 ? 'end' : 'middle' }, [fmtMonth(t.ms)])));
+  svg.append(grid, labels);
+  g.lines.forEach((line, k) => {
+    if (!line.length) return;
+    svg.append(s('polyline', { class: k ? 'bp-dia' : 'bp-sys', points: line.map((p) => `${p.x},${p.y}`).join(' ') }));
+    const dots = s('g', { class: `dots ${k ? 'bp-dia' : 'bp-sys'}` });
+    line.forEach((p) => dots.append(k
+      ? s('rect', { x: p.x - 5, y: p.y - 5, width: 10, height: 10 }, [s('title', {}, [`${fmtDate(p.point.effective)}: diastolic ${p.point.value} mm[Hg] (Observation/${p.point.provenance.id})`])])
+      : s('circle', { cx: p.x, cy: p.y, r: 6 }, [s('title', {}, [`${fmtDate(p.point.effective)}: systolic ${p.point.value} mm[Hg] (Observation/${p.point.provenance.id})`])])));
+    svg.append(dots);
+  });
+  const lastS = sys.at(-1), lastD = dia.at(-1);
+  svg.setAttribute('aria-label', `Blood pressure, ${sys.length} supported readings from ${fmtDate(sys[0].effective)} to ${fmtDate(lastS?.effective)}; latest ${lastS?.value}/${lastD?.value ?? '—'} mm[Hg]. Systolic drawn as circles and a solid line, diastolic as squares and a dashed line.`);
+  $('#bpCount').textContent = `${sys.length} supported blood-pressure readings`;
+  const ds = latestDelta(sys, 0), dd = latestDelta(dia, 0);
+  badge.hidden = !(ds && dd);
+  if (ds && dd) badge.textContent = `${ds.arrow} ${Math.abs(ds.delta)} / ${dd.arrow} ${Math.abs(dd.delta)} mm[Hg] vs. previous`;
+}
+
+/** @param {DashboardData} d */
+function renderQuality(d) {
+  const q = dataQuality(d);
+  const body = $('#qualityRows');
+  body.replaceChildren(...q.rows.map((r) => h('tr', {}, [
+    h('td', {}, [r.label]), h('td', {}, [h('code', {}, [r.loinc])]), h('td', {}, [r.unit]),
+    h('td', { class: 'num' }, [String(r.shown)]),
+    h('td', {}, [r.first && r.last ? `${fmtMonth(Date.parse(r.first))} – ${fmtMonth(Date.parse(r.last))}` : 'No supported result']),
+  ])));
+  const checks = $('#qualityChecks');
+  checks.replaceChildren(
+    h('li', {}, [q.allHaveSource ? '✓ Every value shown links to a FHIR Observation ID.' : '✗ Some values are missing a source ID.']),
+    h('li', {}, [q.excludedTotal
+      ? `! ${q.excludedTotal} record(s) not shown: ${q.excluded.map((e) => `${e.reason} (${e.count})`).join('; ')}.`
+      : '✓ No records were excluded: every observation used a supported code, unit, value and date.']),
+    h('li', {}, [q.truncated ? '! A search stopped at the page limit; some results were not retrieved.' : '✓ Every search was read to the last page.']),
+    h('li', {}, ['✓ Identifiers, address and phone numbers are not loaded.']),
+    h('li', {}, [`Also shown: ${q.medications} active medication(s), ${q.encounters} recent encounter(s). Source: ${q.source}.`]),
+  );
+  $('#qualitySummary').textContent = `${q.shownTotal} results shown · ${q.excludedTotal} excluded`;
+}
+
 /** @param {Cue} c */
 function fillEvidence(c) {
   $('#evidenceTitle').textContent = c.title;
@@ -188,8 +249,8 @@ function renderEncounters(d) {
   if (!d.recentEncounters.length) root.append(h('div', {}, [h('span', {}, ['No encounters found'])]));
 }
 
-/** @type {{cues: Cue[], ev: Cue|undefined, glucose: Cue|undefined}} */
-let current = { cues: [], ev: undefined, glucose: undefined };
+/** @type {{cues: Cue[], ev: Cue|undefined, glucose: Cue|undefined, bp: Cue|undefined}} */
+let current = { cues: [], ev: undefined, glucose: undefined, bp: undefined };
 let bound = false;
 
 /** @param {DashboardData} d */
@@ -200,13 +261,15 @@ export function render(d) {
   renderMetrics(d);
   renderChart(d, a1c);
   renderGlucose(d);
+  renderBP(d);
+  renderQuality(d);
   renderCues(cues);
   renderMeds(d);
   renderEncounters(d);
   // The two evidence buttons (wired by app.js) always show the HbA1c cue.
   const ev = a1c ?? cues[0];
   if (ev) fillEvidence(ev);
-  current = { cues, ev, glucose: glucoseSeriesEvidence(d.series.glucose.points) };
+  current = { cues, ev, glucose: glucoseSeriesEvidence(d.series.glucose.points), bp: bpSeriesEvidence(d.series.systolic.points, d.series.diastolic.points) };
   if (!bound) {
     bound = true;
     for (const id of ['#openEvidence', '#openEvidence2']) {
@@ -215,6 +278,11 @@ export function render(d) {
     // After any evidence view closes, the dialog returns to the HbA1c cue so
     // the two HbA1c buttons and the guided demo always show the reviewed rule.
     $('#evidence').addEventListener('close', () => { if (current.ev) fillEvidence(current.ev); });
+    $('#openBpEvidence').addEventListener('click', () => {
+      if (!current.bp?.evidence.length) return;
+      fillEvidence(current.bp);
+      /** @type {HTMLDialogElement} */ ($('#evidence')).showModal();
+    });
     $('#openGlucoseEvidence').addEventListener('click', () => {
       if (!current.glucose?.evidence.length) return;
       fillEvidence(current.glucose);
