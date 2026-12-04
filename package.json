@@ -1,6 +1,6 @@
 {
   "name": "group128-diabetes-dashboard",
-  "version": "0.5.0",
+  "version": "0.7.0",
   "private": true,
   "type": "module",
   "description": "SMART on FHIR diabetes monitoring dashboard (Group 128)",

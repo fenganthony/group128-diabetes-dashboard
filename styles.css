@@ -24,3 +24,7 @@ button:focus-visible{outline:3px solid #e9b763;outline-offset:2px}
 .encounters .encounter-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
 .meds p{gap:12px}
 .meds p span{flex:0 0 auto;max-width:42%;text-align:right}
+
+.trends{display:flex;flex-direction:column}button:focus-visible,a:focus-visible,.cue:focus-visible{outline:3px solid #e9b763;outline-offset:2px}button:disabled{opacity:.5;cursor:default}
+.panel h2 .unit{font:400 13px Inter,ui-sans-serif,system-ui,sans-serif;color:var(--muted)}
+.chart-panel polyline.bp-dia{stroke:#2f5f8a;stroke-dasharray:10 7}.dots.bp-dia rect{fill:white;stroke:#2f5f8a;stroke-width:3}.series-label{font-size:12px;font-weight:700;fill:var(--ink)}.legend .key{margin-right:10px;white-space:nowrap}.legend .sq{display:inline-block;width:10px;height:10px;border:2px solid #2f5f8a;background:white;vertical-align:-1px}.dq-panel table{margin:4px 0 8px}.dq-panel td.num,.dq-panel th.num{text-align:right}.dq-panel code{font-size:12px}.status.ok{color:var(--teal);background:var(--teal2)}.checks{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px;font-size:13px;color:var(--muted)}.scroll{overflow-x:auto}
