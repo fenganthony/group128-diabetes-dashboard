@@ -6,6 +6,7 @@
  * 3. Authenticated, read-only retrieval + normalization via loadDashboard.
  * Prints only synthetic, non-identifying summaries; tokens are never printed.
  */
+import '../test/webcrypto.js';
 import { buildAuthorize, completeAuthorize, redact } from '../src/smart/smart.js';
 import { createFhirClient, loadDashboard } from '../src/fhir/client.js';
 
