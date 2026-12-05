@@ -27,3 +27,26 @@ export function chartGeometry(points, { step = 0.5, ticks = 4 } = {}) {
   const xTicks = (t1 === t0 ? [t0] : Array.from({ length: 4 }, (_, i) => t0 + (i * (t1 - t0)) / 3)).map((ms) => ({ ms, x: round(x(ms)) }));
   return { lo, hi, yTicks, xTicks, dots: points.map((p, i) => ({ x: round(x(t[i])), y: round(y(p.value)), point: p })) };
 }
+
+/**
+ * Geometry for several series on one shared scale (e.g. systolic and
+ * diastolic blood pressure). Same box and tick rules as chartGeometry.
+ * @param {{value:number, effective:string}[][]} seriesList each ascending by date
+ * @param {{step?:number, ticks?:number}} [o]
+ */
+export function multiChartGeometry(seriesList, o = {}) {
+  const all = seriesList.flat();
+  if (!all.length) return null;
+  // Build the shared scale from every point, then place each series on it.
+  const sorted = [...all].sort((a, b) => Date.parse(a.effective) - Date.parse(b.effective));
+  const base = /** @type {NonNullable<ReturnType<typeof chartGeometry>>} */ (chartGeometry(sorted, o));
+  const t = all.map((p) => Date.parse(p.effective));
+  const t0 = Math.min(...t), t1 = Math.max(...t);
+  const round = (/** @type {number} */ n) => Math.round(n * 10) / 10;
+  const x = (/** @type {number} */ ms) => (t1 === t0 ? (BOX.x0 + BOX.x1) / 2 : BOX.x0 + ((ms - t0) / (t1 - t0)) * (BOX.x1 - BOX.x0));
+  const y = (/** @type {number} */ v) => BOX.y1 - ((v - base.lo) / (base.hi - base.lo)) * (BOX.y1 - BOX.y0);
+  return {
+    lo: base.lo, hi: base.hi, yTicks: base.yTicks, xTicks: base.xTicks,
+    lines: seriesList.map((pts) => pts.map((p) => ({ x: round(x(Date.parse(p.effective))), y: round(y(p.value)), point: p }))),
+  };
+}
