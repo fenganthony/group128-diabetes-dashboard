@@ -1,3 +1,4 @@
+import './webcrypto.js';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { codeChallenge, buildAuthorize, completeAuthorize, redact } from '../src/smart/smart.js';
